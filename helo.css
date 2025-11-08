@@ -1,0 +1,44 @@
+<idoctype html>
+<html>
+<head>  <b> <h2> <center> <marquee>LONER THE INTROVERNT COLLECTIONS</b> </h2> </center> </marquee> 
+<title>Using External css </title>
+<meta http-equiv="refresh" content="60s">
+</head>
+<link href="body.css" type="text/css" rel="stylesheet"/>
+<body>
+<form>
+surname:<input type="text" name="Surname"/>
+<br/>
+First name:<input type="text" name="First name"/>
+<br/>
+password:<input type="password"name="password"/>
+Description:<br/>
+<input type="checkbox" name="BAIT"value="on">Bait
+<input type="checkbox" name="DIT"value="on">Dit
+<input type="checkbox" name="BTHM"value="on">Bthm
+<br/>
+How you got to know about us
+<select name="Description">
+<Option value="Newspaper">Newspaper</option>
+<Option value="friend"selected>Friend</option>
+<option value="Radio">Radio</option>
+<Option value="Other">Other</option>
+<input type="submit" name="submit" value="submit"/>
+<br/>
+<input type="Reset" name="Reset" value="Reset"/>
+<input type="image" name="imagebutton" scr="c:/users/USER/Desktop/website/yusuf.jpg"/> 
+</select>
+</form>
+<div>
+<a href="file:///C:/Users/USER/Desktop/jojo.html">home</a>
+<a href="file:///C:/Users/USER/Desktop/website/ctc.html">CONTACT US</a>
+<a href="file:///C:/Users/USER/Desktop/abuot.html">about us</a>
+<p>Click following the link</p>
+<a href="
+</div>
+<p style="font-family:arial;color:#FF0000;"<i> how to make my business grow </i> </p>
+<marquee>Welcome to St LAWRENCE UNIVERSITY FOR ICT AND ENTREPRENEURSHIP</marquee>
+<marquee behaviour="alternate" direction="up" height="200" bgcolor="#FFFF00"> We have qualified staff,beautiful girls and handsome boys</marquee>
+</head>
+</body>
+</html>
